@@ -1,0 +1,36 @@
+# Ignore data directories
+CistromeMetaX/data/unparsed_factor_data/
+CistromeMetaX/data/unparsed_ontology_data/
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environments
+venv/
+env/
+myenvapi/
+.env
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info/
+
+# Ignore logs
+logs/
+*.log
+
+test_runs/.ipynb_checkpoints/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore downloaded GEO XML directories
+geo_xml/
+benchmark_xml/
+
+# Ignore generated input/output directories
+benchmark_inputs*/
+cistrometax_inputs/
+geometax_inputs/
